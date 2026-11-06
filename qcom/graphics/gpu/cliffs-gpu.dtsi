@@ -4,6 +4,9 @@
 	compatible = "qcom,adreno-gpu-gen7-11-0", "qcom,kgsl-3d0";
 	status = "ok";
 
+	qcom,chipid = <0x43030b00>;
+	qcom,gpu-model = "Adreno735";
+
 	reg = <0x3d00000 0x40000>, <0x3d50000 0x10000>,
 		<0x3d61000 0x800>, <0x3d9e000 0x1000>,
 		<0x10048000 0x8000>, <0x10900000 0x80000>,
